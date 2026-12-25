@@ -133,7 +133,8 @@ function main() {
   if (skipped.length && !args.force) {
     console.log('※ 건너뛴 파일을 교체하려면 --force 를 붙여 다시 실행하세요.');
   }
-  console.log('다음 단계: raw/ 에 원본 문서를 넣고 `/llm-wiki ingest raw/<파일>` 로 흡수하세요.');
+  console.log('다음 단계: 기존 자료를 raw/ 로 옮기려면 `node move-to-raw.mjs --target <dir> --dry-run` 으로 계획을 보고 실행한 뒤,');
+  console.log('          `/llm-wiki ingest raw/` 로 흡수하세요.');
 }
 
 main();
